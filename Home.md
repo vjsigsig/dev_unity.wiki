@@ -1,1 +1,5 @@
-Welcome to the dev_unity wiki!
+Dev_Unity
+=============================================
+
+## その他
+[制作日記](other/diery)
